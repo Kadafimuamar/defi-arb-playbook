@@ -59,6 +59,9 @@ the optimal size, not at the spot price.
 - **[BUNDLE.md](BUNDLE.md)** — **Complete Bundle, $39**: all four paid
   products above together (case study $12 + dataset $15 + template $19 +
   skill $24 = $70 separately; bundle saves $31). One order, one payment.
+- **[FAQ.md](FAQ.md)** — honest answers: what paying buys when the files
+  are visible, why no profit is promised, dataset snapshot limits,
+  executor fork-test duties, scan vs. red-flag review scope, ordering.
 
 ## Honest results
 
