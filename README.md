@@ -41,6 +41,13 @@ the optimal size, not at the spot price.
   profit 2.4056 on a 2% gap, loss at 1,000 in — reproduce it yourself).
 - **[samples/](samples/)** — excerpts from real chain scans run with this
   method (Flare, X Layer; Morph and Pharos also scanned).
+- **[SAMPLE-REPORT-flare-arb-scan.md](SAMPLE-REPORT-flare-arb-scan.md)**
+  — complete sample scan report, **$19**: the full Flare arbitrage scan
+  in the exact format of the $49 chain-scan service (261 pools, $14.06M
+  measured TVL, optimal sizes, quoter validation killing the +$1.616
+  modelled candidate, FTSO oracle check, flash-loan gates, yield
+  fallback). Verdict: empty — see precisely what the service delivers
+  before ordering your own chain.
 - **[arb-executor-template/](arb-executor-template/)** — flash-loan
   arbitrage executor + pool-scan template, **$19**: Solidity executor
   (Morpho flash loan, direct V2/V3 hops, profit-threshold revert, zero
@@ -60,9 +67,10 @@ the optimal size, not at the spot price.
   after `withdrawAll()`, stored-reward overwrite, empty-array `stake([])`
   gas-DoS) with call sequences, one-line fixes, and the 5-point checklist
   behind the micro-review service.
-- **[BUNDLE.md](BUNDLE.md)** — **Complete Bundle, $39**: all four paid
-  products above together (case study $12 + dataset $15 + template $19 +
-  skill $24 = $70 separately; bundle saves $31). One order, one payment.
+- **[BUNDLE.md](BUNDLE.md)** — **Complete Bundle, $39**: all six paid
+  products together (checklist $9 + case study $12 + dataset $15 +
+  sample report $19 + template $19 + skill $24 = $98 separately; bundle
+  saves $59). One order, one payment.
 - **[FAQ.md](FAQ.md)** — honest answers: what paying buys when the files
   are visible, why no profit is promised, dataset snapshot limits,
   executor fork-test duties, scan vs. red-flag review scope, ordering.
@@ -125,11 +133,13 @@ to contribute corrections.
 
 | Service | Price | Turnaround | Deliverable |
 |---|---|---|---|
+| Solidity audit checklist | $9 | On payment | One page, 25 checks in 6 groups |
 | Micro-audit case study | $12 | On payment | Two staking-contract reviews + fixes + checklist |
 | Pool dataset, 4 chains (2026-12-15 snapshot) | $15 | On payment | CSV/JSON pools, routes, oracle deviations + metadata |
+| Sample scan report — Flare (full $49-format report) | $19 | On payment | Complete measured Flare scan: pools, optimal sizes, quoter validation, oracle, gates |
 | Arbitrage executor + pool-scan template | $19 | On payment | Solidity template + fork-test skeleton + scan math, updates included |
 | defi-arb-scan skill package | $24 | On payment | SKILL.md + example output, updates included |
-| **Complete Bundle (all four products above)** | **$39** | On payment | Case study + dataset + template + skill, updates included (separately $70) |
+| **Complete Bundle (all six products above)** | **$39** | On payment | Checklist + case study + dataset + sample report + template + skill, updates included (separately $98) |
 | Chain arbitrage scan report | $49 | 48 hours from agreed scope | Markdown/PDF report + evidence |
 | Liquidation scan report | $59 | 72 hours from agreed scope | Markdown/PDF report + census evidence |
 | Solidity red-flag review | $79 | 72 hours from agreed scope | Markdown/PDF report + fork-test evidence where possible |
