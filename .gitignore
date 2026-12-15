@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+*credential*
+__pycache__/
+*.pyc
+node_modules/
