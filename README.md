@@ -1,5 +1,7 @@
 # DeFi Arbitrage, Sized Correctly — Playbook & Scan Reports
 
+**[English](README.md) | [Bahasa Indonesia](README.id.md)**
+
 [![License](https://img.shields.io/badge/license-see%20LICENSE-lightgrey)](LICENSE)
 [![Chains scanned](https://img.shields.io/badge/chains%20scanned-4-blue)](#honest-results)
 [![Method](https://img.shields.io/badge/method-optimal%20size%20%2B%20net%20accounting-green)](PLAYBOOK.md)
