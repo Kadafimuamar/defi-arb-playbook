@@ -56,9 +56,15 @@ the optimal size, not at the spot price.
   after `withdrawAll()`, stored-reward overwrite, empty-array `stake([])`
   gas-DoS) with call sequences, one-line fixes, and the 5-point checklist
   behind the micro-review service.
-- **[BUNDLE.md](BUNDLE.md)** — **Complete Bundle, $39**: all four paid
-  products above together (case study $12 + dataset $15 + template $19 +
-  skill $24 = $70 separately; bundle saves $31). One order, one payment.
+- **[CHECKLIST-solidity-audit.md](CHECKLIST-solidity-audit.md)** —
+  one-page Solidity audit checklist, **$9**: 25 checks in 6 groups
+  (accounting state, arrays & loops, external tokens, allowances &
+  permits, oracles & prices, value exit), each with the failure pattern
+  it catches, drawn from real reviews and scans run 2026-12-15.
+- **[BUNDLE.md](BUNDLE.md)** — **Complete Bundle, $39**: all five paid
+  products above together (checklist $9 + case study $12 + dataset $15 +
+  template $19 + skill $24 = $79 separately; bundle saves $40). One
+  order, one payment.
 - **[FAQ.md](FAQ.md)** — honest answers: what paying buys when the files
   are visible, why no profit is promised, dataset snapshot limits,
   executor fork-test duties, scan vs. red-flag review scope, ordering.
@@ -110,11 +116,12 @@ to contribute corrections.
 
 | Service | Price | Turnaround | Deliverable |
 |---|---|---|---|
+| Solidity audit checklist (one page, 25 checks) | $9 | On payment | Accounting, arrays, tokens, permits, oracles, exit paths |
 | Micro-audit case study | $12 | On payment | Two staking-contract reviews + fixes + checklist |
 | Pool dataset, 4 chains (2026-12-15 snapshot) | $15 | On payment | CSV/JSON pools, routes, oracle deviations + metadata |
 | Arbitrage executor + pool-scan template | $19 | On payment | Solidity template + fork-test skeleton + scan math, updates included |
 | defi-arb-scan skill package | $24 | On payment | SKILL.md + example output, updates included |
-| **Complete Bundle (all four products above)** | **$39** | On payment | Case study + dataset + template + skill, updates included (separately $70) |
+| **Complete Bundle (all five products above)** | **$39** | On payment | Checklist + case study + dataset + template + skill, updates included (separately $79) |
 | Chain arbitrage scan report | $49 | 48 hours from agreed scope | Markdown/PDF report + evidence |
 | Solidity red-flag review | $79 | 72 hours from agreed scope | Markdown/PDF report + fork-test evidence where possible |
 
