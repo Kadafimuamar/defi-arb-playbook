@@ -1,5 +1,7 @@
 # DeFi Arbitrage, Sized Correctly — Playbook & Scan Reports
 
+**[English](README.md) | [Bahasa Indonesia](README.id.md)**
+
 [![License](https://img.shields.io/badge/license-see%20LICENSE-lightgrey)](LICENSE)
 [![Chains scanned](https://img.shields.io/badge/chains%20scanned-4-blue)](#honest-results)
 [![Method](https://img.shields.io/badge/method-optimal%20size%20%2B%20net%20accounting-green)](PLAYBOOK.md)
@@ -69,9 +71,6 @@ the optimal size, not at the spot price.
 - **[METHODS-QA.md](METHODS-QA.md)** — optimal-size derivation Q&A:
   closed-form two-pool optimum, oracle sizing, gas accounting,
   V3/dynamic-fee limits, with brute-force-verified numbers.
-- **[SERVICES.md](SERVICES.md)** — the full services page: chain arbitrage
-  scan $49, liquidation scan $59, Solidity red-flag review $79 — scope,
-  deliverable, turnaround, terms, and free worked examples for each.
 
 ## Honest results
 
@@ -86,9 +85,6 @@ This is a measurement method, not a profit promise. No returns are
 guaranteed; anyone selling guaranteed arbitrage profit is lying.
 
 ## Services (order via GitHub issue)
-
-Full scope, deliverables, turnaround, terms, and free worked examples for
-each service: **[SERVICES.md](SERVICES.md)**.
 
 1. **Chain arbitrage scan report — $49.** One EVM chain: every DEX with real
    pool liquidity enumerated live, cross-DEX and pool-vs-oracle gaps, optimal
