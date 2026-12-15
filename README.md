@@ -30,6 +30,10 @@ the optimal size, not at the spot price.
 - **[SAMPLE-optimal-sizing.md](SAMPLE-optimal-sizing.md)** — free one-page
   work sample: the optimal-sizing method plus the measured four-chain
   results table (Morph, Pharos, X Layer, Flare, 2026-12-15).
+- **[SAMPLE-liquidation-scan.md](SAMPLE-liquidation-scan.md)** — free
+  sample of the liquidation scan service: Flare measured 2026-12-15
+  (Kinetic whitelist-only, Morpho HF<1 all dust, Enosys 0/155 troves
+  below MCR — stranger profit $0, with the gates and numbers).
 - **[TUTORIAL-rootstock-price-impact.md](TUTORIAL-rootstock-price-impact.md)**
   — free tutorial: *Price Impact on Rootstock AMMs: Why a 2% Gap Can Still
   Lose Money*, with runnable companion code
@@ -56,15 +60,9 @@ the optimal size, not at the spot price.
   after `withdrawAll()`, stored-reward overwrite, empty-array `stake([])`
   gas-DoS) with call sequences, one-line fixes, and the 5-point checklist
   behind the micro-review service.
-- **[CHECKLIST-solidity-audit.md](CHECKLIST-solidity-audit.md)** —
-  one-page Solidity audit checklist, **$9**: 25 checks in 6 groups
-  (accounting state, arrays & loops, external tokens, allowances &
-  permits, oracles & prices, value exit), each with the failure pattern
-  it catches, drawn from real reviews and scans run 2026-12-15.
-- **[BUNDLE.md](BUNDLE.md)** — **Complete Bundle, $39**: all five paid
-  products above together (checklist $9 + case study $12 + dataset $15 +
-  template $19 + skill $24 = $79 separately; bundle saves $40). One
-  order, one payment.
+- **[BUNDLE.md](BUNDLE.md)** — **Complete Bundle, $39**: all four paid
+  products above together (case study $12 + dataset $15 + template $19 +
+  skill $24 = $70 separately; bundle saves $31). One order, one payment.
 - **[FAQ.md](FAQ.md)** — honest answers: what paying buys when the files
   are visible, why no profit is promised, dataset snapshot limits,
   executor fork-test duties, scan vs. red-flag review scope, ordering.
@@ -95,6 +93,14 @@ guaranteed; anyone selling guaranteed arbitrage profit is lying.
    consumers, cross-function correlations. Findings fork-tested where
    possible, ranked by victim asset loss. A red-flag review, not a full
    audit and not a guarantee of safety. 72 hours.
+3. **Liquidation scan report — $59.** One EVM chain: every lending
+   market with real debt, who may liquidate (permissionless vs
+   whitelist, read from deployed contracts), full borrower census with
+   health factors, net accounting on the best candidate (bonus minus
+   flash fee, sell slippage at real depth, gas), and the large
+   positions nearest the threshold. Proven on Flare — see
+   [SAMPLE-liquidation-scan.md](SAMPLE-liquidation-scan.md). Read-only;
+   no liquidations executed. 72 hours.
 
 To order, open an issue in this repo with the chain/contract and what you
 need. Payment terms agreed in the issue before work starts.
@@ -116,13 +122,13 @@ to contribute corrections.
 
 | Service | Price | Turnaround | Deliverable |
 |---|---|---|---|
-| Solidity audit checklist (one page, 25 checks) | $9 | On payment | Accounting, arrays, tokens, permits, oracles, exit paths |
 | Micro-audit case study | $12 | On payment | Two staking-contract reviews + fixes + checklist |
 | Pool dataset, 4 chains (2026-12-15 snapshot) | $15 | On payment | CSV/JSON pools, routes, oracle deviations + metadata |
 | Arbitrage executor + pool-scan template | $19 | On payment | Solidity template + fork-test skeleton + scan math, updates included |
 | defi-arb-scan skill package | $24 | On payment | SKILL.md + example output, updates included |
-| **Complete Bundle (all five products above)** | **$39** | On payment | Checklist + case study + dataset + template + skill, updates included (separately $79) |
+| **Complete Bundle (all four products above)** | **$39** | On payment | Case study + dataset + template + skill, updates included (separately $70) |
 | Chain arbitrage scan report | $49 | 48 hours from agreed scope | Markdown/PDF report + evidence |
+| Liquidation scan report | $59 | 72 hours from agreed scope | Markdown/PDF report + census evidence |
 | Solidity red-flag review | $79 | 72 hours from agreed scope | Markdown/PDF report + fork-test evidence where possible |
 
 Turnaround is honest working time for one chain or one small system;
