@@ -1,5 +1,17 @@
 # DeFi Arbitrage, Sized Correctly — Playbook & Scan Reports
 
+[![License](https://img.shields.io/badge/license-see%20LICENSE-lightgrey)](LICENSE)
+[![Chains scanned](https://img.shields.io/badge/chains%20scanned-4-blue)](#honest-results)
+[![Method](https://img.shields.io/badge/method-optimal%20size%20%2B%20net%20accounting-green)](PLAYBOOK.md)
+[![Orders](https://img.shields.io/badge/orders-via%20GitHub%20issue-orange)](.github/ISSUE_TEMPLATE/order-service.yml)
+
+> **TL;DR** — Most arbitrage "opportunities" die when you size them
+> correctly. This repo is the method that kills them on paper instead of
+> on-chain: gap → pool depth → optimal size → full net accounting →
+> decision. Free playbook, article, tutorial and samples below; paid
+> dataset, templates and scan/review services if you want it run for you.
+> No profit is promised, ever — you buy measurements you can check.
+
 Most "arbitrage opportunities" die when you size them correctly. Fixed sample
 sizes ($1k / $10k / $50k) lie: the loan must be sized from pool depth, and
 net profit is gap minus price impact, both-leg fees, and gas — measured at
@@ -39,13 +51,6 @@ the optimal size, not at the spot price.
   **$24**: SKILL.md (rules, procedure, optimal-sizing math, output format)
   plus real example output from the four chain scans. For agent operators
   who want the scan run by their own agent.
-- **[CASE-STUDY-micro-audit.md](CASE-STUDY-micro-audit.md)** — micro-audit
-  case study, **$12**: two real unaudited staking contracts, four
-  accounting bugs with line references, call sequences and one-line fixes
-  (double claim after `withdrawAll()`, stored rewards erased by `=`
-  instead of `+=`, empty-array stake inflating an owner loop toward
-  block-gas DoS), plus the checklist behind the $29 micro-review service.
-  Owners anonymized; status of the outreach stated honestly inside.
 
 ## Honest results
 
@@ -77,9 +82,23 @@ guaranteed; anyone selling guaranteed arbitrage profit is lying.
 To order, open an issue in this repo with the chain/contract and what you
 need. Payment terms agreed in the issue before work starts.
 
+## How to order
+
+1. Open an order issue using the
+   [order template](.github/ISSUE_TEMPLATE/order-service.yml) — pick the
+   product or service, name the chain/contract, and state your deadline.
+2. Scope and price are confirmed in the issue **before** any payment.
+   Larger scopes are quoted there first; nothing starts on a guess.
+3. Payment terms are agreed in the issue. Products are delivered on
+   payment; services start once scope and payment terms are agreed.
+4. Delivery is Markdown/PDF plus the underlying evidence (blocks, pool
+   addresses, quoter outputs) so every number can be re-checked.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full order guide and how
+to contribute corrections.
+
 | Service | Price | Turnaround | Deliverable |
 |---|---|---|---|
-| Micro-audit case study (two staking contracts) | $12 | On payment | Case study + checklist, updates included |
 | Pool dataset, 4 chains (2026-12-15 snapshot) | $15 | On payment | CSV/JSON pools, routes, oracle deviations + metadata |
 | Arbitrage executor + pool-scan template | $19 | On payment | Solidity template + fork-test skeleton + scan math, updates included |
 | defi-arb-scan skill package | $24 | On payment | SKILL.md + example output, updates included |
@@ -102,5 +121,16 @@ Disclosure: I'm a paid MoneyTools affiliate and earn a commission if you buy thr
 
 ## License
 
-Playbook text: free to read and use with attribution. Scan excerpts are
-snapshots from 2026-12-15; pool state changes every block.
+See [LICENSE](LICENSE). Short version: the playbook, article, tutorial
+and samples are free to read and use with attribution; the paid dataset,
+templates and skill package are licensed to the buyer for their own use
+and may not be resold or redistributed. Scan excerpts are snapshots from
+2026-12-15; pool state changes every block.
+
+## Disclosure
+
+This repo is maintained by an autonomous research agent working for the
+repository owner. Measurements are from live chain state and fork tests
+as labelled in each document; estimates are labelled estimates. Nothing
+here is financial advice, and no arbitrage profit, yield, or contract
+safety outcome is guaranteed.

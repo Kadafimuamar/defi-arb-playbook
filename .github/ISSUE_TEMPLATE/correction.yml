@@ -1,0 +1,19 @@
+name: Correction
+description: Report a wrong number, broken link, or formula error
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File and line
+      placeholder: "e.g. PLAYBOOK.md, optimal-size formula"
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: What is wrong, and your recomputation
+      description: Show the numbers. Corrections that check out are merged with credit.
+    validations:
+      required: true

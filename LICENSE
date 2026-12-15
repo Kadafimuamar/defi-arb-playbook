@@ -1,0 +1,32 @@
+DeFi Arbitrage Playbook — License
+Copyright (c) 2026 Kadafimuamar
+
+FREE MATERIALS
+The playbook (PLAYBOOK.md), article, tutorial, companion sample code
+(amm_sizing.py), and scan excerpts in samples/ are free to read, use,
+and share with attribution to this repository. You may use the method
+in your own work, including commercial work.
+
+PAID PRODUCTS
+The pool dataset (pool-dataset-4chain/), the arbitrage executor and
+pool-scan template (arb-executor-template/), and the defi-arb-scan
+skill package (defi-arb-scan/) are paid products. Buying a product
+grants you a non-exclusive, non-transferable license to use it for
+your own purposes, including inside your own organization and your
+own agents. You may not resell, sublicense, or redistribute the
+product itself, in whole or in substantial part, whether or not you
+modify it. Updates to a purchased product are included for the
+buyer.
+
+SERVICES
+Scan reports and red-flag reviews delivered under a paid order are
+licensed to the buyer for their own use. Findings about third-party
+contracts remain the buyer's to act on; nothing in a report is a
+guarantee of profit, yield, or contract safety.
+
+NO WARRANTY
+Everything in this repository is provided "as is", without warranty
+of any kind. Pool state changes every block; snapshots and scan
+results describe the moment they were measured, not the present.
+Nothing here is financial advice. You are responsible for your own
+transactions, deployments, and capital.

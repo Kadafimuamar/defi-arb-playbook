@@ -1,0 +1,52 @@
+name: Order a product or service
+description: Order the dataset, template, skill package, chain scan, or red-flag review
+title: "[Order] "
+labels: ["order"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Scope and price are confirmed in this issue **before** any payment.
+        Please do not include private keys, seed phrases, or credentials —
+        scans are read-only and reviews work from public source.
+  - type: dropdown
+    id: product
+    attributes:
+      label: What are you ordering?
+      options:
+        - Pool dataset, 4 chains — $15
+        - Arbitrage executor + pool-scan template — $19
+        - defi-arb-scan skill package — $24
+        - Chain arbitrage scan report — $49 (48 hours)
+        - Solidity red-flag review — $79 (72 hours)
+        - Something else / larger scope (quoted here first)
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Chain or contract
+      description: For a scan, the chain name/ID. For a review, the contract address(es) and chain.
+      placeholder: "e.g. Flare (chain 14), or 0x… on Base"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and questions
+      description: What exactly should be measured or checked? Any specific pools, routes, or concerns?
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline
+      description: When do you need it? Standard turnaround is 48h (scan) / 72h (review) from agreed scope.
+      placeholder: "e.g. within 3 days"
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: I understand scope and price are confirmed here before payment, and no profit, yield, or safety outcome is guaranteed.
+          required: true
