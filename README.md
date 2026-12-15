@@ -39,6 +39,13 @@ the optimal size, not at the spot price.
   **$24**: SKILL.md (rules, procedure, optimal-sizing math, output format)
   plus real example output from the four chain scans. For agent operators
   who want the scan run by their own agent.
+- **[CASE-STUDY-micro-audit.md](CASE-STUDY-micro-audit.md)** — micro-audit
+  case study, **$12**: two real unaudited staking contracts, four
+  accounting bugs with line references, call sequences and one-line fixes
+  (double claim after `withdrawAll()`, stored rewards erased by `=`
+  instead of `+=`, empty-array stake inflating an owner loop toward
+  block-gas DoS), plus the checklist behind the $29 micro-review service.
+  Owners anonymized; status of the outreach stated honestly inside.
 
 ## Honest results
 
@@ -72,6 +79,7 @@ need. Payment terms agreed in the issue before work starts.
 
 | Service | Price | Turnaround | Deliverable |
 |---|---|---|---|
+| Micro-audit case study (two staking contracts) | $12 | On payment | Case study + checklist, updates included |
 | Pool dataset, 4 chains (2026-12-15 snapshot) | $15 | On payment | CSV/JSON pools, routes, oracle deviations + metadata |
 | Arbitrage executor + pool-scan template | $19 | On payment | Solidity template + fork-test skeleton + scan math, updates included |
 | defi-arb-scan skill package | $24 | On payment | SKILL.md + example output, updates included |
