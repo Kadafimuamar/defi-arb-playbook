@@ -71,6 +71,9 @@ kaki, dan gas — diukur pada ukuran optimal, bukan pada harga spot.
   file-nya terlihat, kenapa profit tidak dijanjikan, batas snapshot
   dataset, kewajiban fork-test executor, cakupan pindai vs. review
   red-flag, cara order.
+- **[METHODS-QA.md](METHODS-QA.md)** — tanya-jawab turunan ukuran optimal:
+  optimum dua pool closed-form, pengukuran oracle, akuntansi gas,
+  batas V3/fee dinamis, dengan angka terverifikasi brute-force.
 
 ## Hasil jujur
 
