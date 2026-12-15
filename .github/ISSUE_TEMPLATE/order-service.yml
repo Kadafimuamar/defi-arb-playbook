@@ -14,7 +14,11 @@ body:
     attributes:
       label: What are you ordering?
       options:
+        - Solidity audit checklist — $9
+        - Micro-audit case study — $12
         - Pool dataset, 4 chains — $15
+        - Sample scan report, Flare — $19
+        - Complete Bundle (all six products) — $39
         - Arbitrage executor + pool-scan template — $19
         - defi-arb-scan skill package — $24
         - Chain arbitrage scan report — $49 (48 hours)
