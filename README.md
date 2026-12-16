@@ -2,7 +2,7 @@
 
 **[English](README.md) | [Bahasa Indonesia](README.id.md)**
 
-[![License](https://img.shields.io/badge/license-see%20LICENSE-lightgrey)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Chains scanned](https://img.shields.io/badge/chains%20scanned-4-blue)](#honest-results)
 [![Method](https://img.shields.io/badge/method-optimal%20size%20%2B%20net%20accounting-green)](PLAYBOOK.md)
 [![Orders](https://img.shields.io/badge/orders-via%20GitHub%20issue-orange)](.github/ISSUE_TEMPLATE/order-service.yml)
@@ -162,11 +162,13 @@ Disclosure: I'm a paid MoneyTools affiliate and earn a commission if you buy thr
 
 ## License
 
-See [LICENSE](LICENSE). Short version: the playbook, article, tutorial
-and samples are free to read and use with attribution; the paid dataset,
-templates and skill package are licensed to the buyer for their own use
-and may not be resold or redistributed. Scan excerpts are snapshots from
-2026-12-15; pool state changes every block.
+The free materials in this repository — the playbook, article,
+tutorial, companion sample code and samples — are licensed under the
+[MIT License](LICENSE). The paid dataset, templates and skill package
+are excluded from MIT and covered by
+[PAID-PRODUCTS-LICENSE.md](PAID-PRODUCTS-LICENSE.md): licensed to the
+buyer for their own use, not for resale or redistribution. Scan
+excerpts are snapshots from 2026-12-15; pool state changes every block.
 
 ## Disclosure
 
